@@ -1,0 +1,8 @@
+# Standard-library modules omitted: re, os, and pathlib.
+# NumPy is kept below 2.0 for broad TensorFlow/SciPy/scikit-learn compatibility.
+pandas>=2.0.0
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+tensorflow>=2.15.0
